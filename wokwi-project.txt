@@ -1,3 +1,1 @@
-Downloaded from https://wokwi.com/projects/new/esp-idf-esp32
-
-Simulate this project on https://wokwi.com
+Dentro do laço principal (while (1)), o ESP32 monitora continuamente o GPIO 4. Ao detectar o pressionamento do botão (nível lógico 0), o microcontrolador ativa o canal A do L298N (IN1 = 1 e IN2 = 0), mantendo a bomba peristáltica ligada por exatamente 4 segundos por meio da função vTaskDelay(), e desliga ambos os pinos ao término do tempo. Para impedir disparos contínuos ou duplicados, o código aguarda a liberação física do botão e aplica um atraso de debounce de 1 segundo antes de aceitar um novo ciclo. Além disso, pausas periódicas de 50 ms evitam sobrecarga da CPU e reinícios pelo watchdog do FreeRTOS, enquanto registros via ESP_LOGI permitem acompanhar cada evento pelo Monitor Serial.
