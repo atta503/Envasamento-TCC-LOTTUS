@@ -6,7 +6,7 @@
 
 #define PUMP_IN1_GPIO 18      //pino que vai para o L298N
 #define PUMP_IN2_GPIO 19      //pino que vai para o L298N
-#define BUTTON_GPIO 4         //pino 4 ligado ao botão/sensor
+#define BUTTON_GPIO 23        //pino 4 ligado ao botão/sensor
 #define PUMP_RUNTIME_MS 4000  //define tempo de acionamento da bomba (4seg)
 
 static const char *TAG = "BOMBA_SENSOR"; //mensagem no ESP32
